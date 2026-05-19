@@ -1,0 +1,12 @@
+=== GRADE MANAGEMENT SYSTEM ===
+1. Add Student Marks
+2. View All Students
+3. Calculate Averages
+4. Find Top Performers
+5. Generate Report
+6. Exit
+
+Student Name: Alice Johnson
+
+Average: 88.80
+Grade: A
